@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+  </head>
+<body>
+  <main class="container">
+    <h1>Task Manager</h1>
+
+    <section class="form-section">
+      <form id="taskForm">
+        <input type="hidden" id="taskId">
+        <div class="row">
+          <label>Title *</label>
+          <input type="text" id="title" placeholder="Task title">
+        </div>
+        <div class="row">
+          <label>Description</label>
+          <textarea id="description" placeholder="Task description"></textarea>
+        </div>
+        <div class="row">
+          <label>Due Date *</label>
+          <input type="date" id="dueDate">
+        </div>
+        <div class="row">
+          <label>Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button type="submit" id="submitBtn">Add Task</button>
+          <button type="button" id="clearBtn">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="controls">
+      <div>
+        <label>Filter by priority:</label>
+        <select id="filterPriority">
+          <option value="all">All</option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+      </div>
+      <div>
+        <label>Search:</label>
+        <input type="search" id="searchInput" placeholder="Search title or description">
+      </div>
+    </section>
+
+    <section id="tasksSection">
+      <h2>Tasks</h2>
+      <ul id="tasksList" class="tasks-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

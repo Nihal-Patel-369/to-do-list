@@ -1,0 +1,161 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --accent: #2b6cb0;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  margin: 0;
+  padding: 24px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 16px;
+}
+
+.form-section,
+.controls,
+.tasks-list {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+label {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="date"],
+textarea,
+select,
+input[type="search"] {
+  padding: 8px;
+  border: 1px solid #d6dbe6;
+  border-radius: 4px;
+}
+
+textarea {
+  min-height: 64px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button#clearBtn {
+  background: #6c757d;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.tasks-list {
+  list-style: none;
+  padding: 16px;
+  margin: 0;
+}
+
+.task-item {
+  border: 1px solid #e6e9ef;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.task-main {
+  max-width: 72%;
+}
+
+.task-title {
+  font-weight: 600;
+  margin: 0;
+}
+
+.task-meta {
+  font-size: 13px;
+  color: #555;
+  margin-top: 6px;
+}
+
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.btn-edit {
+  background: #38a169;
+}
+
+.btn-delete {
+  background: #e53e3e;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.badge.low {
+  background: #d3f9d8;
+  color: #166534;
+}
+
+.badge.medium {
+  background: #fff4ce;
+  color: #744210;
+}
+
+.badge.high {
+  background: #ffe3e3;
+  color: #742a2a;
+}
+
+@media (max-width: 640px) {
+  .controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-main {
+    max-width: 100%;
+  }
+}
